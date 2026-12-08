@@ -15,6 +15,9 @@
   <remote name="imx"         fetch="https://github.com/nxp-imx"/>
   <remote name="imx-support" fetch="https://github.com/nxp-imx-support"/>
 
+  <remote name="swu"         fetch="https://github.com/sbabic"/>
+  <remote name="tn-bsp"      fetch="https://github.com/TechNexion"/>
+
   <project name="bitbake"           remote="oe" path="sources/bitbake"           revision="51fd94a67fa17650a9ff623492005972bbc7d26f" upstream="refs/tags/yocto-6.0.4"/>
   <project name="openembedded-core" remote="oe" path="sources/openembedded-core" revision="0f03c732a0a2d0506b41b1abe60b3f368b2300dc" upstream="refs/tags/yocto-6.0.4" />
   <project name="meta-openembedded" remote="oe" path="sources/meta-openembedded" revision="f28a144aa0a0ae05ca2ee91e1aef6aa05f6a12db" upstream="wrynose" />
@@ -36,13 +39,17 @@
   <project name="meta-qt6"     remote="qt"        path="sources/meta-qt6"     revision="ec98b3ab1c8deeab9412ef6cbfd55729dc567b01" upstream="6.11" />
   <project name="meta-browser" remote="ossystems" path="sources/meta-browser" revision="407e3ac990f5ed466cb76e5002f918860503799c" upstream="wrynose" />
   <project name="meta-timesys" remote="timesys"   path="sources/meta-timesys" revision="f35d14b3d5b9fae60be4c9aeed93a64810421c64" upstream="wrynose"/>
+  <project name="meta-swupdate" remote="swu"      path="sources/meta-swupdate" revision="cd1f60e5157d0f7b5e8054b376fbb661756d6f15" upstream="wrynose" />
 
 
-  <project name="meta-imx" remote="imx" path="sources/meta-imx" revision="refs/tags/rel_imx_6.18.54_2.2.0" upstream="wrynose-6.18.54_2.2.0">
-     <linkfile src="tools/imx-setup-release.sh" dest="imx-setup-release.sh"/>
-     <linkfile src="README.md" dest="README.md"/>
+  <project name="meta-imx" remote="imx" path="sources/meta-imx" revision="refs/tags/rel_imx_6.18.54_2.2.0" upstream="wrynose-6.18.54_2.2.0" />
+  <project name="meta-tn-imx-bsp" remote="tn-bsp" path="sources/meta-tn-imx-bsp" revision="wrynose_6.18.54-2.2.0-next">
+     <linkfile src="tools/tn-setup-release.sh" dest="tn-setup-release.sh"/>
+     <linkfile src="README" dest="README-TechNexion-BSP"/>
   </project>
   <project name="meta-nxp-connectivity" remote="imx" path="sources/meta-nxp-connectivity" revision="refs/tags/rel_imx_6.18.54_2.2.0" upstream="imx_matter_2026_q1-post" />
+  <project name="meta-tn-wifi" remote="tn-bsp" path="sources/meta-tn-wifi" revision="wrynose_6.18.y"/>
+  <project name="meta-tn-vizionsdk" remote="tn-bsp" path="sources/meta-tn-vizionsdk" revision="wrynose_6.18.y"/>
 
   <project name="meta-nxp-demo-experience" remote="imx-support" path="sources/meta-nxp-demo-experience" revision="refs/tags/rel_imx_6.18.54_2.2.0" upstream="wrynose-6.18.54-2.2.0" />
 
